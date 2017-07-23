@@ -1,4 +1,5 @@
 Welcome to the BankingIBM wiki!
+
 Here is an example of how IBM Cloud helped eliminate fraud in a mobile wallet company:
 https://www.ibm.com/blogs/cloud-computing/2017/04/mobile-wallet-fraud-prevention/
 

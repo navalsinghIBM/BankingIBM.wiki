@@ -1,5 +1,13 @@
 Welcome to the BankingIBM wiki!
 
+
+Infographic (Winning the face-off against fraud):  
+
+http://www.ibmbigdatahub.com/infographic/winning-face-against-fraud  
+
+http://www.ibmbigdatahub.com/sites/default/files/infographic_file/FSS-IBV-counterfraud_Infographic.pdf
+
+
 Here is an example of how IBM Cloud helped eliminate fraud in a mobile wallet company:
 https://www.ibm.com/blogs/cloud-computing/2017/04/mobile-wallet-fraud-prevention/
 
